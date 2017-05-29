@@ -1,0 +1,3 @@
+This page will describe the basic principles of how the offline part of the client works. The source code itself is hopefully documented in the JavaDoc.
+
+The user has the option to play offline against a AI or even to let the AI play against itself. The AI uses the MiniMax-Algorithm with alpha beta pruning to calculate its next move. For now, the best doc about this is [Wikipedia](https://en.wikipedia.org/wiki/Minimax) and [this YouTube video](https://www.youtube.com/watch?v=J1GoI5WHBto) but I plan to document this here, too.
